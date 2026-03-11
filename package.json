@@ -1,0 +1,13 @@
+{
+  "name": "mempool-listener",
+  "version": "1.0.0",
+  "description": "Real-time Ethereum mempool listener that filters high-value pending transactions",
+  "main": "src/listener.js",
+  "scripts": {
+    "start": "node src/listener.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ethers": "^6.12.0"
+  }
+}
